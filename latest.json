@@ -22,8 +22,7 @@
         "date": "2026-11-30T17:54Z",
         "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261130T1754Z.dmg",
         "notes": [
-            "MockTab no longer quits when the Mac runs low on memory, a crash in the previous snapshot",
-            "A CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
+            "MockTab no longer quits when the Mac runs low on memory a CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
             "Preliminary Wacom One 14 pen support",
             "The pen alone wakes displays",
             "An eraser end lying flat no longer moves the pointer",
