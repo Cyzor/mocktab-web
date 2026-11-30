@@ -19,16 +19,17 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-11-29T00:01Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261129T0001Z.dmg",
+        "date": "2026-11-30T17:54Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261130T1754Z.dmg",
         "notes": [
+            "MockTab no longer quits when the Mac runs low on memory, a crash in the previous snapshot",
             "A CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
             "Preliminary Wacom One 14 pen support",
             "The pen alone wakes displays",
             "An eraser end lying flat no longer moves the pointer",
             "Collect Device Data records whether a dragged window moved"
         ],
-        "sha256": "7eaf64aeb0953a6b6fa207b3ecbb5a599409b61a83500c1a36802eea6a217760",
+        "sha256": "045dc4c784bdbae239e523cb7a95d4a3fcd527e477ba94e130e159231233fff6",
         "minimumSystemVersion": "13.0"
     }
 }
