@@ -19,17 +19,19 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-11-30T17:54Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261130T1754Z.dmg",
+        "date": "2026-12-01T01:29Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261201T0129Z.dmg",
         "notes": [
+            "Buttons pane no longer crashes MockTab on a Cintiq 22HD",
+            "Each pen keeps its own pressure curve and smoothing after a restart",
             "MockTab no longer quits when the Mac runs low on memory",
             "A CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
-            "Preliminary Wacom One 14 pen support",
+            "Wacom One 14 pen support",
             "The pen alone wakes displays",
             "An eraser end lying flat no longer moves the pointer",
             "Collect Device Data records whether a dragged window moved"
         ],
-        "sha256": "045dc4c784bdbae239e523cb7a95d4a3fcd527e477ba94e130e159231233fff6",
+        "sha256": "78c9c68a4ea412e53f8789248cfbaf4b6f3a9ab82d1181e9df609863acfbc486",
         "minimumSystemVersion": "13.0"
     }
 }
