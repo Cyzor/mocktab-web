@@ -19,19 +19,21 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-01T01:29Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261201T0129Z.dmg",
+        "date": "2026-12-03T14:59Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261203T1459Z.dmg",
         "notes": [
-            "Buttons pane no longer crashes MockTab on a Cintiq 22HD",
+            "Profiles keep their own versions of settings",
+            "Export and Import cover settings, profiles, per-app overrides, and pens",
+            "The Buttons pane no longer crashes MockTab on a Cintiq 22HD",
             "Each pen keeps its own pressure curve and smoothing after a restart",
             "MockTab no longer quits when the Mac runs low on memory",
             "A CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
-            "Wacom One 14 pen support",
+            "Preliminary Wacom One 14 pen support",
             "The pen alone wakes displays",
             "An eraser end lying flat no longer moves the pointer",
-            "Collect Device Data records whether a dragged window moved"
+            "The Profiles pane opens faster with many tablets"
         ],
-        "sha256": "78c9c68a4ea412e53f8789248cfbaf4b6f3a9ab82d1181e9df609863acfbc486",
+        "sha256": "b18557e62f8928b675bd7b41ba79282820c2a81844c7d96d1c3ad665bfa00c67",
         "minimumSystemVersion": "13.0"
     }
 }
