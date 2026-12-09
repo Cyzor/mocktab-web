@@ -54,7 +54,7 @@
             <section class="hero wrap">
                 <h1>Supported hardware</h1>
                 <p class="lede">
-                    MockTab supports Wacom USB and Bluetooth tablets from 1996 to today, plus some Xencelabs tablets. Each table shows pressure, buttons, connection, and whether the model has been tested.
+                    MockTab supports Wacom USB and Bluetooth tablets from 1996 to today, plus some Xencelabs tablets. Each table shows pressure, buttons, connection, and whether anyone has tested the model.
                 </p>
             </section>
 
@@ -71,7 +71,19 @@
                     <dd>A business or signature display. It may work, but full support isn't a goal.</dd>
                 </dl>
                 <p class="note">
-                    Product IDs are USB IDs; Bluetooth and dongle versions are listed under their USB entry. Tablet not here? Choose <strong>Help › Collect Device Data…</strong> and send us the zip file.
+                    Product IDs are USB IDs; each Bluetooth or dongle version shares its USB entry&rsquo;s row. Tablet not here? Choose <strong>Help › Collect Device Data…</strong>, then attach the zip file to a <a href="https://github.com/Cyzor/tablet-driver/issues/new?template=device-support.yml">support request</a>.
+                </p>
+                <h2 id="help-confirm">Help confirm a tablet</h2>
+                <p>
+                    If your tablet is marked Likely works or Untested, you can help move it to Works:
+                </p>
+                <ol>
+                    <li>Connect the tablet and use it for a while: pen, buttons, and touch if it has them.</li>
+                    <li>Choose <strong>Help › Collect Device Data…</strong> in MockTab and follow the steps.</li>
+                    <li><a href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml">Report how it went</a>, and attach the zip file.</li>
+                </ol>
+                <p>
+                    Every report counts, even &ldquo;it all works.&rdquo; Select a tablet&rsquo;s Likely works or Untested mark to start a report that already names the model.
                 </p>
                 <p class="note">
                     Release years for some models come from TheSevenPens&rsquo; <a href="https://github.com/TheSevenPens/DrawTabData">DrawTabData</a>.
@@ -113,9 +125,11 @@
 <!-- hardware:graphire -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire&amp;model=Graphire%2C+0x0004" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Graphire</td>
                                 <td><code>0x0004</code>, <code>0x0010</code></td>
@@ -126,9 +140,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+2+%284%C3%975%29&amp;model=Graphire+2+%284%C3%975%29%2C+0x0011" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 2 (4×5)</td>
                                 <td><code>0x0011</code></td>
@@ -139,9 +155,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+2+%285%C3%977%29&amp;model=Graphire+2+%285%C3%977%29%2C+0x0012" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 2 (5×7)</td>
                                 <td><code>0x0012</code></td>
@@ -152,9 +170,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+3+%284%C3%975%29&amp;model=Graphire+3+%284%C3%975%29%2C+0x0013" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 3 (4×5)</td>
                                 <td><code>0x0013</code></td>
@@ -165,9 +185,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+3+%286%C3%978%29&amp;model=Graphire+3+%286%C3%978%29%2C+0x0014" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 3 (6×8)</td>
                                 <td><code>0x0014</code></td>
@@ -178,9 +200,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Volito&amp;model=Volito%2C+0x0060" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Volito</td>
                                 <td><code>0x0060</code></td>
@@ -191,9 +215,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PenStation&amp;model=PenStation%2C+0x0061" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PenStation</td>
                                 <td><code>0x0061</code></td>
@@ -204,9 +230,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+3+Wireless+%28CTE-630BT%29&amp;model=Graphire+3+Wireless+%28CTE-630BT%29%2C+0x0081" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 3 Wireless (CTE-630BT)</td>
                                 <td><code>0x0081</code></td>
@@ -217,9 +245,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Volito+2&amp;model=Volito+2%2C+0x0062" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Volito 2</td>
                                 <td><code>0x0062</code></td>
@@ -230,9 +260,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+4+%284%C3%975%29&amp;model=Graphire+4+%284%C3%975%29%2C+0x0015" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 4 (4×5)</td>
                                 <td><code>0x0015</code></td>
@@ -243,9 +275,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Graphire+4+%286%C3%978%29&amp;model=Graphire+4+%286%C3%978%29%2C+0x0016" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Graphire 4 (6×8)</td>
                                 <td><code>0x0016</code></td>
@@ -256,9 +290,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+%28MTE-450%29&amp;model=Bamboo+%28MTE-450%29%2C+0x0065" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo (MTE-450)</td>
                                 <td><code>0x0065</code></td>
@@ -269,9 +305,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Fun+%28CTE-450%29&amp;model=Bamboo+Fun+%28CTE-450%29%2C+0x0017" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Fun (CTE-450)</td>
                                 <td><code>0x0017</code></td>
@@ -282,9 +320,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo1+Medium&amp;model=Bamboo1+Medium%2C+0x0019" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo1 Medium</td>
                                 <td><code>0x0019</code></td>
@@ -295,9 +335,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Volito+2+%282%C3%973%29&amp;model=Volito+2+%282%C3%973%29%2C+0x0063" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Volito 2 (2×3)</td>
                                 <td><code>0x0063</code></td>
@@ -308,9 +350,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PenPartner2&amp;model=PenPartner2%2C+0x0064" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PenPartner2</td>
                                 <td><code>0x0064</code></td>
@@ -355,9 +399,11 @@
 <!-- hardware:intuos1 -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+4%C3%975&amp;model=Intuos+4%C3%975%2C+0x0020" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 4×5</td>
                                 <td><code>0x0020</code></td>
@@ -381,9 +427,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+9%C3%9712&amp;model=Intuos+9%C3%9712%2C+0x0022" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 9×12</td>
                                 <td><code>0x0022</code></td>
@@ -394,9 +442,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+12%C3%9712&amp;model=Intuos+12%C3%9712%2C+0x0023" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 12×12</td>
                                 <td><code>0x0023</code></td>
@@ -407,9 +457,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+12%C3%9718&amp;model=Intuos+12%C3%9718%2C+0x0024" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 12×18</td>
                                 <td><code>0x0024</code></td>
@@ -454,9 +506,11 @@
 <!-- hardware:intuos2 -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+2+%284%C3%975%29&amp;model=Intuos+2+%284%C3%975%29%2C+0x0041" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 2 (4×5)</td>
                                 <td><code>0x0041</code></td>
@@ -467,9 +521,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+2+%286%C3%978%29&amp;model=Intuos+2+%286%C3%978%29%2C+0x0042" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 2 (6×8)</td>
                                 <td><code>0x0042</code></td>
@@ -480,9 +536,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+2+%289%C3%9712%29&amp;model=Intuos+2+%289%C3%9712%29%2C+0x0043" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 2 (9×12)</td>
                                 <td><code>0x0043</code></td>
@@ -493,9 +551,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+2+%2812%C3%9712%29&amp;model=Intuos+2+%2812%C3%9712%29%2C+0x0044" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 2 (12×12)</td>
                                 <td><code>0x0044</code></td>
@@ -506,9 +566,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+2+%2812%C3%9718%29&amp;model=Intuos+2+%2812%C3%9718%29%2C+0x0045" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 2 (12×18)</td>
                                 <td><code>0x0045</code></td>
@@ -519,9 +581,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+2+%286%C3%978%2C+alt%29&amp;model=Intuos+2+%286%C3%978%2C+alt%29%2C+0x0047" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Intuos 2 (6×8, alt)</td>
                                 <td><code>0x0047</code></td>
@@ -566,9 +630,11 @@
 <!-- hardware:intuos3 -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos3+4%C3%975+%28PTZ-430%29&amp;model=Intuos3+4%C3%975+%28PTZ-430%29%2C+0x00B0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos3 4×5 (PTZ-430)</td>
                                 <td><code>0x00B0</code></td>
@@ -579,9 +645,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos3+6%C3%978+%28PTZ-630%29&amp;model=Intuos3+6%C3%978+%28PTZ-630%29%2C+0x00B1" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos3 6×8 (PTZ-630)</td>
                                 <td><code>0x00B1</code></td>
@@ -592,9 +660,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos3+9%C3%9712+%28PTZ-930%29&amp;model=Intuos3+9%C3%9712+%28PTZ-930%29%2C+0x00B2" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos3 9×12 (PTZ-930)</td>
                                 <td><code>0x00B2</code></td>
@@ -605,9 +675,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos3+4%C3%976+WS+%28PTZ-431W%29&amp;model=Intuos3+4%C3%976+WS+%28PTZ-431W%29%2C+0x00B7" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos3 4×6 WS (PTZ-431W)</td>
                                 <td><code>0x00B7</code></td>
@@ -631,9 +703,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos3+12%C3%9712+%28PTZ-1230%29&amp;model=Intuos3+12%C3%9712+%28PTZ-1230%29%2C+0x00B3" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos3 12×12 (PTZ-1230)</td>
                                 <td><code>0x00B3</code></td>
@@ -644,9 +718,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos3+12%C3%9719+WS+%28PTZ-1231W%29&amp;model=Intuos3+12%C3%9719+WS+%28PTZ-1231W%29%2C+0x00B4" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos3 12×19 WS (PTZ-1231W)</td>
                                 <td><code>0x00B4</code></td>
@@ -691,9 +767,11 @@
 <!-- hardware:intuos4 -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos4+S+%28PTK-440%29&amp;model=Intuos4+S+%28PTK-440%29%2C+0x00B8" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos4 S (PTK-440)</td>
                                 <td><code>0x00B8</code></td>
@@ -705,8 +783,8 @@
                             <tr>
                                 <td>
                                     <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                        >Works</span
+                                    ><span aria-hidden="true">&#10003;</span>
                                 </td>
                                 <td>Intuos4 M (PTK-640)</td>
                                 <td><code>0x00B9</code></td>
@@ -717,9 +795,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos4+L+%28PTK-840%29&amp;model=Intuos4+L+%28PTK-840%29%2C+0x00BA" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos4 L (PTK-840)</td>
                                 <td><code>0x00BA</code></td>
@@ -730,9 +810,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos4+XL+%28PTK-1240%29&amp;model=Intuos4+XL+%28PTK-1240%29%2C+0x00BB" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos4 XL (PTK-1240)</td>
                                 <td><code>0x00BB</code></td>
@@ -743,9 +825,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos4+WL+%28PTK-540WL%29&amp;model=Intuos4+WL+%28PTK-540WL%29%2C+0x00BC" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos4 WL (PTK-540WL)</td>
                                 <td><code>0x00BC</code></td>
@@ -756,9 +840,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos4+WL+%28PTK-540WL%29+BT&amp;model=Intuos4+WL+%28PTK-540WL%29+BT%2C+0x00BD" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos4 WL (PTK-540WL) BT</td>
                                 <td><code>0x00BD</code></td>
@@ -780,7 +866,7 @@
                             <span class="muted-h">&middot; 2012–2015</span>
                         </h2>
                         <p>
-                            Intuos5 (PTK-x50, touch PTH-x50) was renamed Intuos Pro (PTH-x51) on the same hardware: 2048 pressure levels, a touch ring, and no Bluetooth. The L (PTH-851) and touch L (PTH-850) work, finger touch included.
+                            Wacom renamed the Intuos5 (PTK-x50, touch PTH-x50) to Intuos Pro (PTH-x51) without changing the hardware: 2048 pressure levels, a touch ring, and no Bluetooth. The L (PTH-851) and touch L (PTH-850) work, finger touch included.
                         </p>
                     </div>
                 </div>
@@ -803,9 +889,11 @@
 <!-- hardware:intuos5 -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos5+touch+S+%28PTH-450%29&amp;model=Intuos5+touch+S+%28PTH-450%29%2C+0x0026" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos5 touch S (PTH-450)</td>
                                 <td><code>0x0026</code></td>
@@ -816,9 +904,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos5+S+%28PTK-450%29&amp;model=Intuos5+S+%28PTK-450%29%2C+0x0029" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos5 S (PTK-450)</td>
                                 <td><code>0x0029</code></td>
@@ -842,9 +932,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos5+touch+M+%28PTH-650%29&amp;model=Intuos5+touch+M+%28PTH-650%29%2C+0x0027" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos5 touch M (PTH-650)</td>
                                 <td><code>0x0027</code></td>
@@ -868,9 +960,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+Pro+S+%28PTH-451%29&amp;model=Intuos+Pro+S+%28PTH-451%29%2C+0x0314" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos Pro S (PTH-451)</td>
                                 <td><code>0x0314</code></td>
@@ -967,9 +1061,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+Pro+S+%28PTH-460%29&amp;model=Intuos+Pro+S+%28PTH-460%29%2C+0x0392" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos Pro S (PTH-460)</td>
                                 <td><code>0x0392</code> (USB), <code>0x0393</code> (BT)</td>
@@ -980,9 +1076,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+Pro+S+%28PTH-460%29&amp;model=Intuos+Pro+S+%28PTH-460%29%2C+0x03DC" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos Pro S (PTH-460)</td>
                                 <td><code>0x03DC</code></td>
@@ -1033,9 +1131,11 @@
 <!-- hardware:intuos-pro-gen3 -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+Pro+S+%28PTK-470%29&amp;model=Intuos+Pro+S+%28PTK-470%29%2C+0x03F5" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos Pro S (PTK-470)</td>
                                 <td><code>0x03F5</code></td>
@@ -1046,9 +1146,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+Pro+M+%28PTK-670%29&amp;model=Intuos+Pro+M+%28PTK-670%29%2C+0x03F7" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos Pro M (PTK-670)</td>
                                 <td><code>0x03F7</code></td>
@@ -1083,7 +1185,7 @@
                             <span class="muted-h">&middot; 2007–present</span>
                         </h2>
                         <p>
-                            Sold as Bamboo, Intuos, or Wacom One depending on year and region: 1024 to 4096 pressure levels, no tilt. The Bamboo Pen (CTL-460) and Bamboo Touch (CTT-460) work. The 2023 Wacom One S and M connect over USB or Bluetooth.
+                            Wacom sold these as Bamboo, Intuos, or Wacom One, depending on year and region: 1024 to 4096 pressure levels, no tilt. The Intuos CTL-4100, CTL-6100, and CTL-6100WL and the 2023 Wacom One S work. The 2023 Wacom One S and M connect over USB or Bluetooth.
                         </p>
                     </div>
                 </div>
@@ -1106,9 +1208,11 @@
 <!-- hardware:consumer -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+One+%28CTF-430%29&amp;model=Bamboo+One+%28CTF-430%29%2C+0x0069" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo One (CTF-430)</td>
                                 <td><code>0x0069</code></td>
@@ -1119,9 +1223,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Works</span
-                                    ><span aria-hidden="true">&#10003;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Touch+%28CTT-460%29&amp;model=Bamboo+Touch+%28CTT-460%29%2C+0x00D0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Touch (CTT-460)</td>
                                 <td><code>0x00D0</code></td>
@@ -1132,9 +1238,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Pen+%26+Touch+%28CTH-460%29&amp;model=Bamboo+Pen+%26+Touch+%28CTH-460%29%2C+0x00D1" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Pen &amp; Touch (CTH-460)</td>
                                 <td><code>0x00D1</code></td>
@@ -1145,9 +1253,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Fun+Pen+%26+Touch+%28CTH-461%29&amp;model=Bamboo+Fun+Pen+%26+Touch+%28CTH-461%29%2C+0x00D6" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Fun Pen &amp; Touch (CTH-461)</td>
                                 <td><code>0x00D6</code></td>
@@ -1158,9 +1268,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Pen+%28CTL-660%29&amp;model=Bamboo+Pen+%28CTL-660%29%2C+0x00D7" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Pen (CTL-660)</td>
                                 <td><code>0x00D7</code></td>
@@ -1171,9 +1283,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTE-460&amp;model=Wacom+CTE-460%2C+0x006A" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTE-460</td>
                                 <td><code>0x006A</code></td>
@@ -1185,8 +1299,8 @@
                             <tr>
                                 <td>
                                     <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                        >Works</span
+                                    ><span aria-hidden="true">&#10003;</span>
                                 </td>
                                 <td>Wacom CTE-650</td>
                                 <td><code>0x0018</code></td>
@@ -1197,9 +1311,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTE-660&amp;model=Wacom+CTE-660%2C+0x006B" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTE-660</td>
                                 <td><code>0x006B</code></td>
@@ -1210,9 +1326,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Pen+%28CTL-660%29&amp;model=Bamboo+Pen+%28CTL-660%29%2C+0x00D5" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Pen (CTL-660)</td>
                                 <td><code>0x00D5</code></td>
@@ -1223,9 +1341,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Craft+%28CTH-461%29&amp;model=Bamboo+Craft+%28CTH-461%29%2C+0x00D2" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Craft (CTH-461)</td>
                                 <td><code>0x00D2</code></td>
@@ -1236,9 +1356,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Pen+%28CTL-460%29&amp;model=Bamboo+Pen+%28CTL-460%29%2C+0x00D4" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Pen (CTL-460)</td>
                                 <td><code>0x00D4</code></td>
@@ -1249,9 +1371,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Pen+%26+Touch+SE+%28CTH-461SE%29&amp;model=Bamboo+Pen+%26+Touch+SE+%28CTH-461SE%29%2C+0x00DA" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Pen &amp; Touch SE (CTH-461SE)</td>
                                 <td><code>0x00DA</code></td>
@@ -1262,9 +1386,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Pen+%26+Touch+SE+%28CTH-661SE%29&amp;model=Bamboo+Pen+%26+Touch+SE+%28CTH-661SE%29%2C+0x00DB" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Pen &amp; Touch SE (CTH-661SE)</td>
                                 <td><code>0x00DB</code></td>
@@ -1275,9 +1401,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-661&amp;model=Wacom+CTH-661%2C+0x00D3" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-661</td>
                                 <td><code>0x00D3</code>, <code>0x00D8</code></td>
@@ -1288,9 +1416,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-470&amp;model=Wacom+CTH-470%2C+0x00DE" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-470</td>
                                 <td><code>0x00DE</code></td>
@@ -1301,9 +1431,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-670&amp;model=Wacom+CTH-670%2C+0x00DF" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-670</td>
                                 <td><code>0x00DF</code></td>
@@ -1314,9 +1446,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-470&amp;model=Wacom+CTL-470%2C+0x00DD" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-470</td>
                                 <td><code>0x00DD</code></td>
@@ -1327,9 +1461,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-300&amp;model=Wacom+CTH-300%2C+0x0319" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-300</td>
                                 <td><code>0x0319</code></td>
@@ -1340,9 +1476,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-301&amp;model=Wacom+CTH-301%2C+0x0318" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-301</td>
                                 <td><code>0x0318</code></td>
@@ -1353,9 +1491,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-480&amp;model=Wacom+CTH-480%2C+0x0302" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-480</td>
                                 <td><code>0x0302</code></td>
@@ -1366,9 +1506,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-680&amp;model=Wacom+CTH-680%2C+0x0303" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-680</td>
                                 <td><code>0x0303</code></td>
@@ -1379,9 +1521,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-471&amp;model=Wacom+CTL-471%2C+0x0300" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-471</td>
                                 <td><code>0x0300</code></td>
@@ -1392,9 +1536,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-480&amp;model=Wacom+CTL-480%2C+0x030E" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-480</td>
                                 <td><code>0x030E</code></td>
@@ -1405,9 +1551,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-671&amp;model=Wacom+CTL-671%2C+0x0301" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-671</td>
                                 <td><code>0x0301</code></td>
@@ -1418,9 +1566,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-680&amp;model=Wacom+CTL-680%2C+0x0323" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-680</td>
                                 <td><code>0x0323</code></td>
@@ -1431,9 +1581,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTH-490&amp;model=Wacom+CTH-490%2C+0x033C" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTH-490</td>
                                 <td><code>0x033C</code></td>
@@ -1457,9 +1609,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-472&amp;model=Wacom+CTL-472%2C+0x037A" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-472</td>
                                 <td><code>0x037A</code></td>
@@ -1470,9 +1624,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-490&amp;model=Wacom+CTL-490%2C+0x033B" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-490</td>
                                 <td><code>0x033B</code></td>
@@ -1483,9 +1639,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-672&amp;model=Wacom+CTL-672%2C+0x037B" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-672</td>
                                 <td><code>0x037B</code></td>
@@ -1496,9 +1654,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-690&amp;model=Wacom+CTL-690%2C+0x033D" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-690</td>
                                 <td><code>0x033D</code></td>
@@ -1510,8 +1670,8 @@
                             <tr>
                                 <td>
                                     <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                        >Works</span
+                                    ><span aria-hidden="true">&#10003;</span>
                                 </td>
                                 <td>Wacom CTL-4100</td>
                                 <td><code>0x0374</code></td>
@@ -1522,9 +1682,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+CTL-4100WL&amp;model=Wacom+CTL-4100WL%2C+0x0376" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom CTL-4100WL</td>
                                 <td><code>0x0376</code>, <code>0x0377</code>, <code>0x03C5</code></td>
@@ -1536,8 +1698,8 @@
                             <tr>
                                 <td>
                                     <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                        >Works</span
+                                    ><span aria-hidden="true">&#10003;</span>
                                 </td>
                                 <td>Wacom CTL-6100</td>
                                 <td><code>0x0375</code></td>
@@ -1549,8 +1711,8 @@
                             <tr>
                                 <td>
                                     <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                        >Works</span
+                                    ><span aria-hidden="true">&#10003;</span>
                                 </td>
                                 <td>Wacom CTL-6100WL</td>
                                 <td><code>0x0378</code>, <code>0x03C7</code></td>
@@ -1561,9 +1723,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+CTL-4100WL&amp;model=CTL-4100WL%2C+0x03C6" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>CTL-4100WL</td>
                                 <td><code>0x03C6</code></td>
@@ -1574,9 +1738,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+CTL-6100WL&amp;model=CTL-6100WL%2C+0x03C8" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>CTL-6100WL</td>
                                 <td><code>0x03C8</code></td>
@@ -1587,9 +1753,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Intuos+M+%28CTL-6100WL%29&amp;model=Intuos+M+%28CTL-6100WL%29%2C+0x0379" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Intuos M (CTL-6100WL)</td>
                                 <td><code>0x0379</code></td>
@@ -1613,9 +1781,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+S+%28CTC-4110WL%29&amp;model=One+S+%28CTC-4110WL%29%2C+0x0101" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>One S (CTC-4110WL)</td>
                                 <td><code>0x0101</code></td>
@@ -1626,9 +1796,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+S+%28CTC-4110WL%2C+Android%29&amp;model=One+S+%28CTC-4110WL%2C+Android%29%2C+0x0104" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>One S (CTC-4110WL, Android)</td>
                                 <td><code>0x0104</code></td>
@@ -1639,9 +1811,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+M+%28CTC-6110WL%29&amp;model=One+M+%28CTC-6110WL%29%2C+0x0102" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>One M (CTC-6110WL)</td>
                                 <td><code>0x0102</code></td>
@@ -1652,9 +1826,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+M+%28CTC-6110WL%29&amp;model=One+M+%28CTC-6110WL%29%2C+0x0103" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>One M (CTC-6110WL)</td>
                                 <td><code>0x0103</code></td>
@@ -1665,9 +1841,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+M+%28CTC-6110WL%2C+Android%29&amp;model=One+M+%28CTC-6110WL%2C+Android%29%2C+0x0105" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>One M (CTC-6110WL, Android)</td>
                                 <td><code>0x0105</code></td>
@@ -1678,9 +1856,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Touch+%28CTT-460A%29&amp;model=Bamboo+Touch+%28CTT-460A%29%2C+0x00D9" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Touch (CTT-460A)</td>
                                 <td><code>0x00D9</code></td>
@@ -1691,9 +1871,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Bamboo+Touch+%28CTT-470%29&amp;model=Bamboo+Touch+%28CTT-470%29%2C+0x00DC" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Bamboo Touch (CTT-470)</td>
                                 <td><code>0x00DC</code></td>
@@ -1738,9 +1920,11 @@
 <!-- hardware:displays -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+21UX+%28DTZ-2100%29&amp;model=Cintiq+21UX+%28DTZ-2100%29%2C+0x003F" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 21UX (DTZ-2100)</td>
                                 <td><code>0x003F</code></td>
@@ -1751,9 +1935,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+12WX&amp;model=Cintiq+12WX%2C+0x00C6" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 12WX</td>
                                 <td><code>0x00C6</code></td>
@@ -1764,9 +1950,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+20WSX+%28DTZ-2000W%29&amp;model=Cintiq+20WSX+%28DTZ-2000W%29%2C+0x00C5" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 20WSX (DTZ-2000W)</td>
                                 <td><code>0x00C5</code></td>
@@ -1803,9 +1991,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+22HD+%28DTK-2200%29&amp;model=Cintiq+22HD+%28DTK-2200%29%2C+0x00FA" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 22HD (DTK-2200)</td>
                                 <td><code>0x00FA</code>, <code>0x00F9</code></td>
@@ -1816,9 +2006,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+13HD+%28DTK-1300%29&amp;model=Cintiq+13HD+%28DTK-1300%29%2C+0x0304" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 13HD (DTK-1300)</td>
                                 <td><code>0x0304</code></td>
@@ -1842,9 +2034,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+22HD+Touch+%28DTH-2200%29&amp;model=Cintiq+22HD+Touch+%28DTH-2200%29%2C+0x005B" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 22HD Touch (DTH-2200)</td>
                                 <td><code>0x005B</code></td>
@@ -1855,22 +2049,26 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Companion+2+%28DTH-W1310%29&amp;model=Cintiq+Companion+2+%28DTH-W1310%29%2C+0x0325" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Companion 2 (DTH-W1310)</td>
                                 <td><code>0x0325</code></td>
                                 <td>2015</td>
                                 <td>2047 (11-bit)</td>
-                                <td>4 keys</td>
+                                <td>11 keys</td>
                                 <td>USB</td>
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+27QHD+%28DTK-2700%29&amp;model=Cintiq+27QHD+%28DTK-2700%29%2C+0x032A" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 27QHD (DTK-2700)</td>
                                 <td><code>0x032A</code></td>
@@ -1894,9 +2092,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+13HD+Touch+%28DTH-1300%29&amp;model=Cintiq+13HD+Touch+%28DTH-1300%29%2C+0x0333" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 13HD Touch (DTH-1300)</td>
                                 <td><code>0x0333</code></td>
@@ -1907,9 +2107,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+MobileStudio+Pro+13+%28DTH-W1320%29&amp;model=MobileStudio+Pro+13+%28DTH-W1320%29%2C+0x034D" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>MobileStudio Pro 13 (DTH-W1320)</td>
                                 <td><code>0x034D</code></td>
@@ -1920,9 +2122,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+MobileStudio+Pro+16+%28DTH-W1620%29&amp;model=MobileStudio+Pro+16+%28DTH-W1620%29%2C+0x034E" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>MobileStudio Pro 16 (DTH-W1620)</td>
                                 <td><code>0x034E</code></td>
@@ -1933,9 +2137,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+16+%28DTH-1620%29&amp;model=Cintiq+Pro+16+%28DTH-1620%29%2C+0x0350" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 16 (DTH-1620)</td>
                                 <td><code>0x0350</code></td>
@@ -1946,9 +2152,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+MobileStudio+Pro+16+%28DTH-W1620%2C+alt%29&amp;model=MobileStudio+Pro+16+%28DTH-W1620%2C+alt%29%2C+0x03AA" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>MobileStudio Pro 16 (DTH-W1620, alt)</td>
                                 <td><code>0x03AA</code></td>
@@ -1959,9 +2167,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+DTH-1320&amp;model=Wacom+DTH-1320%2C+0x034F" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom DTH-1320</td>
                                 <td><code>0x034F</code></td>
@@ -1972,9 +2182,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+24+%28DTK-2420%2C+pen+only%29&amp;model=Cintiq+Pro+24+%28DTK-2420%2C+pen+only%29%2C+0x037C" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 24 (DTK-2420, pen only)</td>
                                 <td><code>0x037C</code></td>
@@ -1985,9 +2197,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+24+%28DTH-2420%2C+touch%29&amp;model=Cintiq+Pro+24+%28DTH-2420%2C+touch%29%2C+0x0351" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 24 (DTH-2420, touch)</td>
                                 <td><code>0x0351</code></td>
@@ -1998,9 +2212,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+16+%28DTK-1660%29&amp;model=Cintiq+16+%28DTK-1660%29%2C+0x0390" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 16 (DTK-1660)</td>
                                 <td><code>0x0390</code>, <code>0x03AE</code></td>
@@ -2011,9 +2227,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+32+%28DTH-3220%29&amp;model=Cintiq+Pro+32+%28DTH-3220%29%2C+0x0352" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 32 (DTH-3220)</td>
                                 <td><code>0x0352</code></td>
@@ -2024,9 +2242,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Wacom+One+%28DTC-133%29&amp;model=Wacom+One+%28DTC-133%29%2C+0x03A6" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Wacom One (DTC-133)</td>
                                 <td><code>0x03A6</code></td>
@@ -2037,9 +2257,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+22+%28DTK-2260%29&amp;model=Cintiq+22+%28DTK-2260%29%2C+0x0391" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 22 (DTK-2260)</td>
                                 <td><code>0x0391</code></td>
@@ -2050,9 +2272,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+MobileStudio+Pro+13+%28DTH-W1321%29&amp;model=MobileStudio+Pro+13+%28DTH-W1321%29%2C+0x0398" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>MobileStudio Pro 13 (DTH-W1321)</td>
                                 <td><code>0x0398</code></td>
@@ -2063,9 +2287,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+MobileStudio+Pro+16+%28DTH-W1621%29&amp;model=MobileStudio+Pro+16+%28DTH-W1621%29%2C+0x0399" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>MobileStudio Pro 16 (DTH-W1621)</td>
                                 <td><code>0x0399</code></td>
@@ -2076,9 +2302,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+%28DTC-133%29&amp;model=One+%28DTC-133%29%2C+0x03BD" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>One (DTC-133)</td>
                                 <td><code>0x03BD</code></td>
@@ -2102,9 +2330,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+27+%28DTH-271%29&amp;model=Cintiq+Pro+27+%28DTH-271%29%2C+0x03C0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 27 (DTH-271)</td>
                                 <td><code>0x03C0</code></td>
@@ -2115,9 +2345,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+Pen+Display+12+%28DTC-121%29&amp;model=One+Pen+Display+12+%28DTC-121%29%2C+0x03CE" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>One Pen Display 12 (DTC-121)</td>
                                 <td><code>0x03CE</code></td>
@@ -2128,9 +2360,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+22+%28DTH-227%29&amp;model=Cintiq+Pro+22+%28DTH-227%29%2C+0x03D0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 22 (DTH-227)</td>
                                 <td><code>0x03D0</code></td>
@@ -2141,9 +2375,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Pro+17+%28DTH172%29&amp;model=Cintiq+Pro+17+%28DTH172%29%2C+0x03C4" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Pro 17 (DTH172)</td>
                                 <td><code>0x03C4</code></td>
@@ -2154,9 +2390,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+Pen+Display+13+%28DTH134%29&amp;model=One+Pen+Display+13+%28DTH134%29%2C+0x03CB" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>One Pen Display 13 (DTH134)</td>
                                 <td><code>0x03CB</code></td>
@@ -2167,9 +2405,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTH134&amp;model=DTH134%2C+0x03EC" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>DTH134</td>
                                 <td><code>0x03EC</code></td>
@@ -2180,9 +2420,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTC121&amp;model=DTC121%2C+0x03ED" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>DTC121</td>
                                 <td><code>0x03ED</code></td>
@@ -2193,9 +2435,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Movink+13+%28DTH-135%29&amp;model=Movink+13+%28DTH-135%29%2C+0x03F0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Movink 13 (DTH-135)</td>
                                 <td><code>0x03F0</code></td>
@@ -2206,9 +2450,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+16+gen+3+%28DTK-168%29&amp;model=Cintiq+16+gen+3+%28DTK-168%29%2C+0x03E6" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 16 gen 3 (DTK-168)</td>
                                 <td><code>0x03E6</code></td>
@@ -2220,8 +2466,8 @@
                             <tr>
                                 <td>
                                     <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                        >Works</span
+                                    ><span aria-hidden="true">&#10003;</span>
                                 </td>
                                 <td>One 14 (DTC-141)</td>
                                 <td><code>0x040F</code></td>
@@ -2232,9 +2478,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+24+%28DTK246%29&amp;model=Cintiq+24+%28DTK246%29%2C+0x03E7" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 24 (DTK246)</td>
                                 <td><code>0x03E7</code></td>
@@ -2245,9 +2493,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+24+Touch+%28DTH246%29&amp;model=Cintiq+24+Touch+%28DTH246%29%2C+0x03FD" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 24 Touch (DTH246)</td>
                                 <td><code>0x03FD</code></td>
@@ -2258,9 +2508,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTK-1660E&amp;model=DTK-1660E%2C+0x0396" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>DTK-1660E</td>
                                 <td><code>0x0396</code></td>
@@ -2271,9 +2523,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTK-1660E&amp;model=DTK-1660E%2C+0x03B0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>DTK-1660E</td>
                                 <td><code>0x03B0</code></td>
@@ -2284,9 +2538,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTK-168E&amp;model=DTK-168E%2C+0x03EE" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>DTK-168E</td>
                                 <td><code>0x03EE</code></td>
@@ -2297,9 +2553,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTK-246E&amp;model=DTK-246E%2C+0x03EF" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>DTK-246E</td>
                                 <td><code>0x03EF</code></td>
@@ -2310,9 +2568,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTH-246E&amp;model=DTH-246E%2C+0x03FF" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Untested. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8230;</span></a
+                                    >
                                 </td>
                                 <td>DTH-246E</td>
                                 <td><code>0x03FF</code></td>
@@ -2323,9 +2583,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+14+Touch+%28DTH142%29&amp;model=One+14+Touch+%28DTH142%29%2C+0x0423" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>One 14 Touch (DTH142)</td>
                                 <td><code>0x0423</code></td>
@@ -2336,11 +2598,13 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Untested</span
-                                    ><span aria-hidden="true">&#8230;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+One+14+Touch+%28DTH142E%29&amp;model=One+14+Touch+%28DTH142E%29%2C+0x0428" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
-                                <td>One 14 Touch (DTH142)</td>
+                                <td>One 14 Touch (DTH142E)</td>
                                 <td><code>0x0428</code></td>
                                 <td>—</td>
                                 <td>4095 (12-bit)</td>
@@ -2349,9 +2613,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+22+%28DTK-2241%29&amp;model=Cintiq+22+%28DTK-2241%29%2C+0x0057" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 22 (DTK-2241)</td>
                                 <td><code>0x0057</code></td>
@@ -2362,9 +2628,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+22+Touch+%28DTH-2242%29&amp;model=Cintiq+22+Touch+%28DTH-2242%29%2C+0x0059" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq 22 Touch (DTH-2242)</td>
                                 <td><code>0x0059</code></td>
@@ -2599,9 +2867,11 @@
 <!-- hardware:pl -->
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL400&amp;model=PL400%2C+0x0030" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL400</td>
                                 <td><code>0x0030</code></td>
@@ -2612,9 +2882,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL500&amp;model=PL500%2C+0x0031" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL500</td>
                                 <td><code>0x0031</code></td>
@@ -2625,9 +2897,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL600&amp;model=PL600%2C+0x0032" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL600</td>
                                 <td><code>0x0032</code></td>
@@ -2638,9 +2912,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL550+%28Cintiq+15X%29&amp;model=PL550+%28Cintiq+15X%29%2C+0x0034" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL550 (Cintiq 15X)</td>
                                 <td><code>0x0034</code></td>
@@ -2651,9 +2927,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL800+%28Cintiq+18SX%29&amp;model=PL800+%28Cintiq+18SX%29%2C+0x0035" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL800 (Cintiq 18SX)</td>
                                 <td><code>0x0035</code></td>
@@ -2664,9 +2942,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL700&amp;model=PL700%2C+0x0037" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL700</td>
                                 <td><code>0x0037</code></td>
@@ -2677,9 +2957,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTF-521&amp;model=DTF-521%2C+0x00C4" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>DTF-521</td>
                                 <td><code>0x00C4</code></td>
@@ -2690,9 +2972,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL600SX&amp;model=PL600SX%2C+0x0033" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL600SX</td>
                                 <td><code>0x0033</code></td>
@@ -2703,9 +2987,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+PL510&amp;model=PL510%2C+0x0038" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>PL510</td>
                                 <td><code>0x0038</code></td>
@@ -2716,9 +3002,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTF-720&amp;model=DTF-720%2C+0x00C0" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>DTF-720</td>
                                 <td><code>0x00C0</code></td>
@@ -2729,9 +3017,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+DTF-720a&amp;model=DTF-720a%2C+0x00C2" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>DTF-720a</td>
                                 <td><code>0x00C2</code></td>
@@ -2742,9 +3032,11 @@
                             </tr>
                             <tr>
                                 <td>
-                                    <span class="visually-hidden"
-                                        >Likely works</span
-                                    ><span aria-hidden="true">&#8776;</span>
+                                    <a class="status-link" href="https://github.com/Cyzor/tablet-driver/issues/new?template=tablet-report.yml&amp;title=Tablet+report%3A+Cintiq+Partner+%28PTU-600%29&amp;model=Cintiq+Partner+%28PTU-600%29%2C+0x0003" title="Tried this tablet? Report how it went."
+                                        ><span class="visually-hidden"
+                                            >Likely works. Report how it works on your tablet.</span
+                                        ><span aria-hidden="true">&#8776;</span></a
+                                    >
                                 </td>
                                 <td>Cintiq Partner (PTU-600)</td>
                                 <td><code>0x0003</code></td>
@@ -2908,7 +3200,7 @@
                 </ul>
 
                 <p class="note">
-                    Have a tablet that isn&rsquo;t listed, or tried one marked untested? Please <a href="https://github.com/Cyzor/tablet-driver/issues/new">open an issue</a> with the model number and what happened, and attach the zip file from <strong>Help › Collect Device Data…</strong>.
+                    Don&rsquo;t see your tablet here? Please <a href="https://github.com/Cyzor/tablet-driver/issues/new?template=device-support.yml">request support for it</a>, and attach the zip file from <strong>Help › Collect Device Data…</strong>. If your tablet is marked Likely works or Untested, <a href="#help-confirm">you can help confirm it</a>.
                 </p>
 
                 <p class="note">

@@ -705,6 +705,16 @@ dl.legend dd {
     text-align: center;
 }
 
+/* A mark that needs testing opens the report form; it keeps the plain mark's look until the pointer rests on it. */
+a.status-link {
+    color: inherit;
+    text-decoration: none;
+}
+
+a.status-link:hover {
+    color: var(--accent-hover);
+}
+
 @media (max-width: 480px) {
     dl.legend {
         grid-template-columns: 1fr;
