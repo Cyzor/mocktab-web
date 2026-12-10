@@ -27,7 +27,7 @@
             "A banner on every pane lists each missing permission and how to grant it",
             "The Buttons pane no longer crashes MockTab on a Cintiq 22HD",
             "Each pen keeps its own pressure curve and smoothing after a restart",
-            "A pen no longer multiplies in the Pens list, and extra copies saved earlier go away",
+            "A pen no longer multiplies in the Pens list",
             "MockTab no longer quits when the Mac runs low on memory",
             "A CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
             "With two tablets, a resting pen no longer pulls the cursor away",
