@@ -291,7 +291,7 @@
                     </div>
                     macOS asks for each permission the first time the driver
                     needs it. If the prompts never appeared, reinstall the
-                    driver to bring them back.
+                    driver to bring them back. macOS 27.3 and later may show none; see <a href="#permissions">macOS permission setup</a>.
                 </div>
 
                 <h3 id="wacom-driver-fix">Patched legacy Wacom drivers</h3>
@@ -378,6 +378,11 @@
                             </tr>
                         </tbody>
                     </table>
+                </div>
+
+                <div class="callout">
+                    <div class="callout-label">macOS 27.3 and later</div>
+                    If <code>com.wacom.IOManager</code> isn't listed under Accessibility, add it with <strong>+</strong> under <strong>System &amp; App Protection Override</strong> and choose <strong>Override System Protections</strong>.
                 </div>
 
                 <h3 id="resetting-permissions">Resetting stuck permissions</h3>
@@ -485,11 +490,7 @@
 
                 <h3>4. Grant permissions</h3>
                 <p>
-                    MockTab needs Accessibility and Input Monitoring. The
-                    <a href="/configuration.html">Configuration</a> page walks
-                    through both. If a toggle has no effect, remove MockTab from
-                    the list and add it again. Moving or reinstalling MockTab
-                    can undo an earlier permission.
+                    MockTab needs two permissions. Its banner lists any that are missing, and the <a href="/configuration.html#permissions">Configuration</a> page walks through both. Moving or reinstalling MockTab can undo an earlier permission.
                 </p>
 
                 <!-- ─── POST-INSTALL ─── -->
@@ -502,7 +503,7 @@
                         >System Settings → Privacy &amp; Security →
                         Accessibility</strong
                     >, make sure MockTab is on, then quit and reopen it. If it's
-                    already on, remove it and add it again.
+                    already on, remove it and add it again. On macOS 27.3 and later, follow MockTab's banner instead.
                 </p>
 
                 <div class="callout">
@@ -706,7 +707,7 @@
                     </li>
                     <li>
                         Grant Accessibility and Input Monitoring permissions
-                        when prompted.
+                        when prompted. On macOS 27.3 and later, add it by hand with <strong>Override System Protections</strong>.
                     </li>
                     <li>
                         Check that your tablet appears in the Tablets list. If

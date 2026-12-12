@@ -135,15 +135,15 @@
             "name": "How do I install it?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Download the latest disk image (.dmg) from Releases, drag MockTab.app into your Applications folder, and open it. The First launch section above describes the privacy prompts."
+                "text": "Download the latest disk image (.dmg) from Releases, drag MockTab.app into your Applications folder, and open it. The First launch section above describes the permissions MockTab needs."
             }
         },
         {
             "@type": "Question",
-            "name": "Is this spyware? The privacy prompts sound suspicious.",
+            "name": "Is this spyware? The permission requests sound suspicious.",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "No. MockTab has no telemetry, analytics, or tracking. It goes online only when you ask it to look for updates, or weekly if you turn that on. It reads a short version list from mocktab.org and sends no settings or tablet details. For support requests, MockTab can save tablet details to a file on your Mac. You decide whether to share it. MockTab needs Accessibility to deliver pen input and pressure to other apps, and Input Monitoring to read the tablet. Its source code is on GitHub."
+                "text": "No. MockTab has no telemetry, analytics, or tracking. It goes online only when you ask it to look for updates, or weekly if you turn that on. It reads a short version list from mocktab.org and sends no settings or tablet details. For support requests, MockTab can save tablet details to a file on your Mac. You decide whether to share it. MockTab needs Accessibility (System & App Protection Override on macOS 27.3 and later) to deliver pen input and pressure to other apps, and Input Monitoring to read the tablet. Its source code is on GitHub."
             }
         },
         {
@@ -159,7 +159,7 @@
             "name": "How do I remove MockTab?",
             "acceptedAnswer": {
                 "@type": "Answer",
-                "text": "Quit MockTab from the menu bar, then drag MockTab.app to the Trash. To remove its settings, delete ~/Library/Preferences/com.cyzor.mocktab.plist and the folder ~/Library/Application Support/com.cyzor.mocktab, which holds settings backups. You can also revoke its Accessibility and Input Monitoring permissions in Privacy & Security. MockTab installs no system extensions, background services, or login items."
+                "text": "Quit MockTab from the menu bar, then drag MockTab.app to the Trash. To remove its settings, delete ~/Library/Preferences/com.cyzor.mocktab.plist and the folder ~/Library/Application Support/com.cyzor.mocktab, which holds settings backups. You can also revoke its permissions in Privacy & Security: Accessibility (System & App Protection Override on macOS 27.3 and later) and Input Monitoring. MockTab installs no system extensions, background services, or login items."
             }
         },
         {
@@ -375,7 +375,7 @@
 				First launch
 			</h2>
 			<p>
-				macOS asks for Accessibility and Input Monitoring permissions so MockTab can read tablet input. See <a href="configuration.html">Configuration</a> for a walkthrough with screenshots.
+				MockTab needs permission to control the pointer and to read the tablet. A banner in MockTab lists what's missing. See <a href="configuration.html#permissions">Configuration</a> for the steps.
 			</p>
 		</section>
 		<div class="shot-wrap">
@@ -482,12 +482,12 @@
 					How do I install it?
 				</p>
 				<p class="faq-a">
-					Download the latest disk image <code>(.dmg)</code> from <a href="https://github.com/Cyzor/tablet-driver/releases">Releases</a>, drag <code>MockTab.app</code> into your Applications folder, and open it. The <a href="#first-launch">First launch</a> section above describes the privacy prompts. 
+					Download the latest disk image <code>(.dmg)</code> from <a href="https://github.com/Cyzor/tablet-driver/releases">Releases</a>, drag <code>MockTab.app</code> into your Applications folder, and open it. The <a href="#first-launch">First launch</a> section above describes the permissions MockTab needs. 
 				</p>
 			</div>
 			<div class="faq-item">
 				<p class="faq-q">
-					Is this spyware? The privacy prompts sound suspicious. 
+					Is this spyware? The permission requests sound suspicious. 
 				</p>
 				<div class="faq-a">
 					<p>
@@ -500,7 +500,7 @@
 						For support requests, MockTab can save tablet details to a file on your Mac. You decide whether to share it.
 					</p>
 					<p>
-						MockTab needs Accessibility to deliver pen input and pressure to other apps, and Input Monitoring to read the tablet. Its source code is on GitHub.
+						MockTab needs Accessibility (System &amp; App Protection Override on macOS 27.3 and later) to deliver pen input and pressure to other apps, and Input Monitoring to read the tablet. Its source code is on GitHub.
 					</p>
 				</div>
 			</div>
@@ -526,7 +526,7 @@
 						Quit MockTab from the menu bar, then drag <code>MockTab.app</code> to the Trash.
 					</p>
 					<p>
-						To remove its settings, delete <code>~/Library/Preferences/com.cyzor.mocktab.plist</code> and the folder <code>~/Library/Application Support/com.cyzor.mocktab</code>, which holds settings backups. You can also revoke its Accessibility and Input Monitoring permissions in Privacy & Security. MockTab installs no system extensions, background services, or login items.
+						To remove its settings, delete <code>~/Library/Preferences/com.cyzor.mocktab.plist</code> and the folder <code>~/Library/Application Support/com.cyzor.mocktab</code>, which holds settings backups. You can also revoke its permissions in Privacy & Security: Accessibility (System &amp; App Protection Override on macOS 27.3 and later) and Input Monitoring. MockTab installs no system extensions, background services, or login items.
 					</p>
 				</div>
 			</div>
