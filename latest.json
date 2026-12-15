@@ -19,8 +19,8 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-10T19:31Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261210T1931Z.dmg",
+        "date": "2026-12-15T19:42Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261215T1942Z.dmg",
         "notes": [
             "Profiles keep their own versions of settings",
             "Export and Import cover settings, profiles, per-app overrides, and pens",
@@ -33,7 +33,7 @@
             "With two tablets, a resting pen no longer pulls the cursor away",
             "Preliminary support for the Wacom One 14 pen, Cintiq Companion 2 keys and rocker, and Xencelabs Pen Tablet Medium v2 and Medium SE v2"
         ],
-        "sha256": "761cc426b3304480b54257502cc9d6014f5dc927a76d4811ad897630bc4e0862",
+        "sha256": "d7d52d78ecc16b974a82a0cd7165d7e4eeb9fd3ee0aa3daf9be16b74133ce0cd",
         "minimumSystemVersion": "13.0"
     }
 }
