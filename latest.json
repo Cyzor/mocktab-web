@@ -20,21 +20,17 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-15T19:42Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261215T1942Z.dmg",
+        "date": "2026-12-20T14:53Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261220T1453Z.dmg",
         "notes": [
-            "Profiles keep their own versions of settings",
-            "Export and Import cover settings, profiles, per-app overrides, and pens",
-            "A banner on every pane lists each missing permission and how to grant it",
-            "The Buttons pane no longer crashes MockTab on a Cintiq 22HD",
-            "Each pen keeps its own pressure curve and smoothing after a restart",
-            "A pen no longer multiplies in the Pens list",
-            "MockTab no longer quits when the Mac runs low on memory",
-            "A CTL-6100 pen no longer freezes the cursor after a pause, and one that stops clicking may recover",
-            "With two tablets, a resting pen no longer pulls the cursor away",
-            "Preliminary support for the Wacom One 14 pen, Cintiq Companion 2 keys and rocker, and Xencelabs Pen Tablet Medium v2 and Medium SE v2"
+            "A pen on the 2015 Intuos (CTH-490, CTH-690, and their pen-only siblings) no longer reads as fully tilted",
+            "The Profiles menu lists profiles directly, and the menu bar menu lists them too",
+            "New profiles get a free name suggested while typing",
+            "Importing an older configuration file keeps every profile",
+            "Help has search and Edit > Find",
+            "With a wireless receiver, the pen leaves before a paired tablet takes over"
         ],
-        "sha256": "d7d52d78ecc16b974a82a0cd7165d7e4eeb9fd3ee0aa3daf9be16b74133ce0cd",
+        "sha256": "84c75a4d0329d8d02b7cd3bc554d50ed984dbc88898cad0905e2a10e76581443",
         "minimumSystemVersion": "13.0"
     }
 }
