@@ -8,7 +8,7 @@
   "0x009A": "listed under Wireless",
   "0x009D": "listed under Wireless",
   "0x00F6": "touch sensor; paired with its pen display",
-  "0x0109": "not on sale yet (pre-order only)",
+  "0x010A": "list it once a release includes it (0.6.3 doesn't)",
   "0x0326": "touch sensor; paired with its pen display",
   "0x032C": "touch sensor; paired with its pen display",
   "0x0331": "listed under Wireless",
@@ -639,6 +639,12 @@
    "year": "2023",
    "transport": "USB (Android mode)",
    "order": 43
+  },
+  "0x0109": {
+   "section": "consumer",
+   "year": "2026",
+   "name": "Wacom CTK-4120",
+   "order": 46
   },
   "0x0300": {
    "section": "consumer",

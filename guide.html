@@ -98,6 +98,10 @@
         A profile saves a tablet's settings, such as display, pressure, and buttons, so
         you can switch between workflows.
       </p>
+      <p>
+        A new profile follows the tablet's own settings and stores only what you change
+        while it's active. Each profile keeps its own per-app overrides.
+      </p>
 
       <div class="shot-wrap section-shot">
         <img class="shot light" src="images/ui/profiles-light.png" width="717" height="862" alt="MockTab Profiles pane">
@@ -106,8 +110,8 @@
 
       <h3 id="app-overrides">Per-app overrides</h3>
       <p>
-        The bar at the top of the Buttons, Tablet Area, Display, and Pen Feel panes
-        holds per-app settings. <strong>Global</strong> edits the shared settings; an
+        The bar at the top of the Buttons, Tablet Area, Display, Pen Feel, and Touch
+        panes holds per-app settings. <strong>Global</strong> edits the shared settings; an
         app's chip edits that app's own.
       </p>
       <p>
@@ -118,6 +122,11 @@
         An app appears in the bar once it has its own settings. Removing it deletes
         them, and the shared settings apply again.
       </p>
+      <p>
+        <strong>Reset</strong> removes the current app's overrides. Hold <kbd>⌥</kbd> to
+        change it to <strong>Remove All</strong>, which removes every app's overrides
+        for this tablet.
+      </p>
       <div class="shot-wrap section-shot">
         <img class="shot light" src="images/ui/add-app-light.png" width="609" height="662" alt="Adding a per-app override by drag and drop or drop-down menu">
         <img class="shot dark" src="images/ui/add-app-dark.png" width="609" height="662" alt="Adding a per-app override by drag and drop or drop-down menu (dark theme)">
@@ -125,13 +134,16 @@
 
       <h3 id="export-import">Export and import</h3>
       <p>
-        Drag the JSON tile in the Profiles pane to the Finder to save all settings. Drag
-        a file onto the tile to import it and choose which tablets to bring in.
+        Drag the JSON tile in the Profiles pane to the Finder to save every tablet's
+        settings, profiles, per-app overrides, and pens. The file includes serial
+        numbers and app names, so check it before you share it.
       </p>
-      <div class="shot-wrap section-shot">
-        <img class="shot light" src="images/ui/import-light.png" width="488" height="543" alt="Profile import dialog">
-        <img class="shot dark" src="images/ui/import-dark.png" width="488" height="543" alt="Profile import dialog (dark theme)">
-      </div>
+      <p>
+        Drag a file onto the tile to import it and choose which tablets to bring in. An
+        import replaces those tablets' settings. Profiles and overrides added since the
+        file was saved stay, and <kbd>⌘Z</kbd> undoes the import. The Profiles menu can
+        also export and import.
+      </p>
 
       <h2 id="buttons">Buttons</h2>
       <p>
@@ -176,6 +188,10 @@
         <li>
           <p class="name">Key Combination</p>
           <p class="desc">Sends a keyboard shortcut, with optional modifiers (<kbd>⌘</kbd> <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>⌃</kbd>). Click the record button and type the shortcut.</p>
+        </li>
+        <li>
+          <p class="name">Open</p>
+          <p class="desc">Opens an app, file, link, or Keyboard Maestro macro. Drag one onto the button's row. To type or fix a URL, right-click the row and choose <strong>Edit URL</strong>.</p>
         </li>
         <li>
           <p class="name">Function Keys</p>
@@ -249,8 +265,7 @@
 
       <h3 id="ring-slots">Touch rings, dials, and slots</h3>
       <p>
-        Touch rings, dials, and the scroll wheel on some Intuos models work the same
-        way. Each has up to four modes, called <em>slots</em>, with their own action and
+        Touch rings and dials work the same way. Each has up to four modes, called <em>slots</em>, with their own action and
         speed. Ring lights show the current slot, and the center button has its own
         action.
       </p>
