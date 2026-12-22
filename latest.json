@@ -20,8 +20,8 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-22T18:41Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261222T1841Z.dmg",
+        "date": "2026-12-22T23:48Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261222T2348Z.dmg",
         "notes": [
             "The Xencelabs Pen Tablet Medium's pen works again",
             "A tablet key set to Pan View or Left Click keeps working when the pen briefly leaves range",
@@ -34,7 +34,7 @@
             "Importing an older configuration file keeps every profile, and a damaged file no longer crashes MockTab",
             "The Profiles menus list profiles directly, and Help has search"
         ],
-        "sha256": "6f9d4aed93076e00b77d1d304364d16e720f6c2e3a86f4973abcf50a69da8ee6",
+        "sha256": "e1f6c9c86148e1eeaa266d3e6bd2defef7d949df8275e0aee9c7716abcba6ae5",
         "minimumSystemVersion": "13.0"
     }
 }
