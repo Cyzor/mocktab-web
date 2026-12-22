@@ -20,17 +20,21 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-20T14:53Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261220T1453Z.dmg",
+        "date": "2026-12-22T18:41Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261222T1841Z.dmg",
         "notes": [
+            "The Xencelabs Pen Tablet Medium's pen works again",
+            "A tablet key set to Pan View or Left Click keeps working when the pen briefly leaves range",
+            "Eraser on a side button stays on when you switch apps",
+            "Reset Pane to Defaults covers everything its pane shows, and nothing else",
+            "Settings windows reopen at the size you left them",
+            "Button fields record Command-Tab and other system shortcuts",
+            "Preliminary support for the medium 2026 Intuos",
             "A pen on the 2015 Intuos (CTH-490, CTH-690, and their pen-only siblings) no longer reads as fully tilted",
-            "The Profiles menu lists profiles directly, and the menu bar menu lists them too",
-            "New profiles get a free name suggested while typing",
-            "Importing an older configuration file keeps every profile",
-            "Help has search and Edit > Find",
-            "With a wireless receiver, the pen leaves before a paired tablet takes over"
+            "Importing an older configuration file keeps every profile, and a damaged file no longer crashes MockTab",
+            "The Profiles menus list profiles directly, and Help has search"
         ],
-        "sha256": "84c75a4d0329d8d02b7cd3bc554d50ed984dbc88898cad0905e2a10e76581443",
+        "sha256": "6f9d4aed93076e00b77d1d304364d16e720f6c2e3a86f4973abcf50a69da8ee6",
         "minimumSystemVersion": "13.0"
     }
 }
