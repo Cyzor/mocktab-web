@@ -20,21 +20,25 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-22T23:48Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261222T2348Z.dmg",
+        "date": "2026-12-24T14:19Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261224T1419Z.dmg",
         "notes": [
+            "Fixes two drag-and-drop crashes in the December 22 snapshot",
             "The Xencelabs Pen Tablet Medium's pen works again",
-            "A tablet key set to Pan View or Left Click keeps working when the pen briefly leaves range",
-            "Eraser on a side button stays on when you switch apps",
-            "Reset Pane to Defaults covers everything its pane shows, and nothing else",
-            "Settings windows reopen at the size you left them",
+            "A tablet key held for Pan View or a click keeps working when the pen briefly leaves range",
+            "A held side button should no longer let go as you draw on a Cintiq 21UX, 12WX, or 20WSX",
+            "Graphire, Bamboo, One by Wacom, and PL tablets no longer call their pen unsupported",
+            "The 2015 Intuos (CTL/CTH-490 and -690) no longer reads its pen as fully tilted",
+            "The menus now list your profiles, and the Profiles pane can switch back to Device Defaults",
+            "Undo returns to the profile and app where you made the change",
+            "Resetting a pane affects the right app and keeps a pen display on its own screen",
             "Button fields record Command-Tab and other system shortcuts",
-            "Preliminary support for the medium 2026 Intuos",
-            "A pen on the 2015 Intuos (CTH-490, CTH-690, and their pen-only siblings) no longer reads as fully tilted",
-            "Importing an older configuration file keeps every profile, and a damaged file no longer crashes MockTab",
-            "The Profiles menus list profiles directly, and Help has search"
+            "Settings windows no longer grow when reopened, and Help has search",
+            "Collect Device Data keeps what MockTab can't read, and hides more serial numbers",
+            "Preliminary support for the medium 2026 Intuos, and for Bluetooth on the Intuos4 Wireless",
+            "Preliminary pen fixes for the 2025 Cintiq 16, Cintiq Pro 17, 22, and 27, Movink 13, and Wacom One 12, 13, and 14 Touch"
         ],
-        "sha256": "e1f6c9c86148e1eeaa266d3e6bd2defef7d949df8275e0aee9c7716abcba6ae5",
+        "sha256": "d4599b7015eafed9708ce6123b711d954194e741e693583caedaaea096c17f17",
         "minimumSystemVersion": "13.0"
     }
 }
