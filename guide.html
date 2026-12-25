@@ -48,11 +48,11 @@
         The panes:
       </p>
       <ul>
-        <li><strong><a href="#devices">Devices</a></strong>: connected tablets, battery, and connection.</li>
+        <li><strong><a href="#devices">Devices</a></strong>: every tablet and pen MockTab has found.</li>
         <li><strong><a href="#profiles">Profiles</a></strong>: named presets and per-app settings.</li>
         <li><strong><a href="#buttons">Buttons</a></strong>: pen buttons, ExpressKeys, touch rings, and dials.</li>
-        <li><strong><a href="#tablet-area">Tablet Area</a></strong>: active area and orientation.</li>
-        <li><strong><a href="#display">Display</a></strong>: which display, and alignment.</li>
+        <li><strong><a href="#tablet-area">Tablet Area</a></strong>: active area, orientation, and calibration.</li>
+        <li><strong><a href="#display">Display</a></strong>: which display.</li>
         <li><strong><a href="#pen-feel">Pen Feel</a></strong>: pressure, steadiness, clicks, and rotation.</li>
         <li><strong><a href="#touch">Touch</a></strong>: finger scrolling, tapping, and touch area, on tablets with touch.</li>
         <li><strong><a href="#scratchpad">Scratchpad</a></strong>: a blank canvas for testing.</li>
@@ -77,8 +77,10 @@
 
       <h2 id="devices">Devices</h2>
       <p>
-        The Devices pane lists every tablet MockTab has found, with its name,
-        connection, and battery level.
+        The Devices pane lists every tablet MockTab has found, with its name and
+        serial number or ID. A green checkmark marks a connected one. The bar at the
+        bottom of the window shows that tablet's connection and, for wireless
+        tablets, its battery.
       </p>
       <p>
         Each connected tablet has its own settings. Switch between them with the tabs at
@@ -346,9 +348,10 @@
       <p>
         The Tablet Area pane sets which part of the tablet maps to the display. Drag the
         rectangle or its handles; it snaps to the screen area's shape. <strong>Fit to
-        Tablet</strong>, <strong>Fit to Screen Area</strong>, and <strong>Best
-        Fit</strong> size it in one click, and <strong>Edit Mapping</strong> takes exact
-        numbers. Help lists the modifier and arrow keys.
+        Screen Area</strong> and <strong>Reset to Full Area</strong> size it in one
+        click. Click the width or height below it to type an exact size. To set the
+        tablet and screen areas together, right-click the drawing and choose
+        <strong>Edit Mapping…</strong> Help lists the modifier and arrow keys.
       </p>
       <p>
         <strong>Proportional mapping</strong> matches the area's shape to the display's,
@@ -376,10 +379,16 @@
         back.
       </p>
 
+      <h3 id="calibration">Calibration</h3>
+      <p>
+        For pen displays. If the cursor sits beside the pen tip, click
+        <strong>Calibrate…</strong> and tap each target. <strong>Pointer
+        Offset</strong> then shifts the cursor by small amounts.
+      </p>
+
       <h2 id="display">Display</h2>
       <p>
-        The Display pane chooses which screen the tablet controls, and
-        fine-tunes alignment.
+        The Display pane chooses which screen the tablet controls.
       </p>
       <div class="shot-wrap section-shot">
         <img class="shot light" src="images/ui/displays-light.png" width="717" height="992" alt="MockTab Display pane">
@@ -397,15 +406,7 @@
         <strong>Active Displays</strong> chooses which monitors the toggle visits.
       </p>
 
-      <h3 id="calibration">Calibration</h3>
-      <p>
-        <strong>Pointer Offset</strong> shifts the cursor. On pen displays, use it to
-        line the cursor up with the pen tip.
-      </p>
-      <p>
-        <strong>Parallax Offset</strong> allows even finer adjustment, below a single
-        pixel.
-      </p>
+      <h3 id="screen-controls">Brightness and color</h3>
       <p>
         On supported pen displays, <strong>Brightness</strong>, <strong>Contrast</strong>,
         and, where available, <strong>Gamma</strong> and <strong>Color Space</strong>
