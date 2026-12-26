@@ -20,20 +20,18 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-26T02:42Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261226T0242Z.dmg",
+        "date": "2026-12-26T21:50Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261226T2150Z.dmg",
         "notes": [
-            "MockTab should now ignore a palm resting on the PTH-850",
-            "Your first finger swipe after lifting the pen moves the pointer",
-            "You can remove an app from the app override bar while a profile is active",
-            "Toggle Display works on the first press, and you can choose the second of two identical screens",
-            "In relative mode, the pointer stops at screen edges and no longer jumps back after another device moves it",
-            "Importing a configuration from 0.6.2 or earlier keeps its orientation and calibration",
-            "The menu bar icon and Dock menu open the settings window you used last",
-            "MockTab ends touch gestures and releases held keys when a tablet loses its connection",
-            "MockTab no longer crashes on a Mac that has gone months without a restart"
+            "In relative mode, lifting a Wacom mouse off an Intuos4, Intuos5, or Intuos Pro (2013 or 2017) stops the pointer",
+            "The pen stays on the main display when your Span or Toggle displays are unplugged",
+            "The pen no longer snaps to edges where a hidden Dock can't appear",
+            "Tablet Area opens your tablet's window, not the Xencelabs remote's",
+            "Touch should work after sleep on MobileStudio Pro, Cintiq Pro 13, and older touch Cintiqs",
+            "MockTab recognizes the pens for a second Intuos2 6×8 model",
+            "Redo no longer removes a connected tablet"
         ],
-        "sha256": "e25611063eb64769eaa3c1de6ffbf3cb3c8f942928e07b408845b72882504d43",
+        "sha256": "50c217cbc3a95393c72e74b3e2681f75649ede79b38f5b9610d94be395e29941",
         "minimumSystemVersion": "13.0"
     }
 }
