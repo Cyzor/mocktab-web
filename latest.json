@@ -20,25 +20,20 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-24T14:19Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261224T1419Z.dmg",
+        "date": "2026-12-26T02:42Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261226T0242Z.dmg",
         "notes": [
-            "Fixes two drag-and-drop crashes in the December 22 snapshot",
-            "The Xencelabs Pen Tablet Medium's pen works again",
-            "A tablet key held for Pan View or a click keeps working when the pen briefly leaves range",
-            "A held side button should no longer let go as you draw on a Cintiq 21UX, 12WX, or 20WSX",
-            "Graphire, Bamboo, One by Wacom, and PL tablets no longer call their pen unsupported",
-            "The 2015 Intuos (CTL/CTH-490 and -690) no longer reads its pen as fully tilted",
-            "The menus now list your profiles, and the Profiles pane can switch back to Device Defaults",
-            "Undo returns to the profile and app where you made the change",
-            "Resetting a pane affects the right app and keeps a pen display on its own screen",
-            "Button fields record Command-Tab and other system shortcuts",
-            "Settings windows no longer grow when reopened, and Help has search",
-            "Collect Device Data keeps what MockTab can't read, and hides more serial numbers",
-            "Preliminary support for the medium 2026 Intuos, and for Bluetooth on the Intuos4 Wireless",
-            "Preliminary pen fixes for the 2025 Cintiq 16, Cintiq Pro 17, 22, and 27, Movink 13, and Wacom One 12, 13, and 14 Touch"
+            "MockTab should now ignore a palm resting on the PTH-850",
+            "Your first finger swipe after lifting the pen moves the pointer",
+            "You can remove an app from the app override bar while a profile is active",
+            "Toggle Display works on the first press, and you can choose the second of two identical screens",
+            "In relative mode, the pointer stops at screen edges and no longer jumps back after another device moves it",
+            "Importing a configuration from 0.6.2 or earlier keeps its orientation and calibration",
+            "The menu bar icon and Dock menu open the settings window you used last",
+            "MockTab ends touch gestures and releases held keys when a tablet loses its connection",
+            "MockTab no longer crashes on a Mac that has gone months without a restart"
         ],
-        "sha256": "d4599b7015eafed9708ce6123b711d954194e741e693583caedaaea096c17f17",
+        "sha256": "e25611063eb64769eaa3c1de6ffbf3cb3c8f942928e07b408845b72882504d43",
         "minimumSystemVersion": "13.0"
     }
 }
