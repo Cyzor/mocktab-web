@@ -20,18 +20,15 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-26T21:50Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261226T2150Z.dmg",
+        "date": "2026-12-27T19:55Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261227T1955Z.dmg",
         "notes": [
-            "In relative mode, lifting a Wacom mouse off an Intuos4, Intuos5, or Intuos Pro (2013 or 2017) stops the pointer",
-            "The pen stays on the main display when your Span or Toggle displays are unplugged",
-            "The pen no longer snaps to edges where a hidden Dock can't appear",
-            "Tablet Area opens your tablet's window, not the Xencelabs remote's",
-            "Touch should work after sleep on MobileStudio Pro, Cintiq Pro 13, and older touch Cintiqs",
-            "MockTab recognizes the pens for a second Intuos2 6×8 model",
-            "Redo no longer removes a connected tablet"
+            "Wacom mice now move the pointer like an ordinary mouse, whatever your pens use",
+            "Pen Feel has a Cursor Speed slider while you use a mouse",
+            "The mouse wheel follows the Natural Scrolling setting in macOS and scrolls twice as far",
+            "Toggle Relative Mode switches only the tool in use, pens or mouse"
         ],
-        "sha256": "50c217cbc3a95393c72e74b3e2681f75649ede79b38f5b9610d94be395e29941",
+        "sha256": "eb04510b23b586294fdf817db6b1a048147ee2177529a6dea61525552942cf4f",
         "minimumSystemVersion": "13.0"
     }
 }
