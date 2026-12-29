@@ -20,15 +20,20 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-27T19:55Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261227T1955Z.dmg",
+        "date": "2026-12-29T18:45Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261229T1845Z.dmg",
         "notes": [
-            "Wacom mice now move the pointer like an ordinary mouse, whatever your pens use",
-            "Pen Feel has a Cursor Speed slider while you use a mouse",
-            "The mouse wheel follows the Natural Scrolling setting in macOS and scrolls twice as far",
-            "Toggle Relative Mode switches only the tool in use, pens or mouse"
+            "Right-click menus stay open when the pen leaves range, and close without choosing an item",
+            "A quick right-click with a Xencelabs pen keeps its menu open as you move to an item",
+            "A Wacom mouse lifted mid-drag holds the drag for up to 4 seconds",
+            "A worn Wacom mouse button should no longer click twice",
+            "Every Wacom mouse button follows the action you set for it",
+            "Touching a Cintiq should no longer move the pointer while touch is off in MockTab",
+            "Each pen keeps its own Pen Feel settings",
+            "The Buttons pane draws the ExpressKey Remote and Xencelabs remote",
+            "Key displays on the Intuos4 Wireless should show labels over Bluetooth"
         ],
-        "sha256": "eb04510b23b586294fdf817db6b1a048147ee2177529a6dea61525552942cf4f",
+        "sha256": "3f7d3903168a5334c601dfa253bdcad25024b394249f711a79214177fc3667de",
         "minimumSystemVersion": "13.0"
     }
 }
