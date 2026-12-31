@@ -20,20 +20,19 @@
         "minimumSystemVersion": "13.0"
     },
     "snapshot": {
-        "date": "2026-12-29T18:45Z",
-        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261229T1845Z.dmg",
+        "date": "2026-12-31T17:15Z",
+        "url": "https://github.com/Cyzor/tablet-driver/releases/download/snapshot/MockTab-snapshot-20261231T1715Z.dmg",
         "notes": [
-            "Right-click menus stay open when the pen leaves range, and close without choosing an item",
-            "A quick right-click with a Xencelabs pen keeps its menu open as you move to an item",
-            "A Wacom mouse lifted mid-drag holds the drag for up to 4 seconds",
-            "A worn Wacom mouse button should no longer click twice",
-            "Every Wacom mouse button follows the action you set for it",
-            "Touching a Cintiq should no longer move the pointer while touch is off in MockTab",
-            "Each pen keeps its own Pen Feel settings",
-            "The Buttons pane draws the ExpressKey Remote and Xencelabs remote",
-            "Key displays on the Intuos4 Wireless should show labels over Bluetooth"
+            "MockTab should no longer crash on macOS 27.4",
+            "Each pen or mouse can open its settings in a window of its own",
+            "Pen Feel groups its settings into four sections, and shows only those that apply when you use a mouse",
+            "Smoothing is stronger at most settings, so you may want to lower yours",
+            "Adding an app no longer shows the previous app's settings",
+            "Bamboo and 2013 Intuos pens should work through Wacom's wireless receiver",
+            "The Buttons pane draws the left keys of the 2013 and 2015 Intuos in the right order",
+            "The green button zooms a settings window instead of entering full screen"
         ],
-        "sha256": "3f7d3903168a5334c601dfa253bdcad25024b394249f711a79214177fc3667de",
+        "sha256": "806e21dba51083b2d61ffe286ace8d568189d12989af5a3413e339d0a0269cbd",
         "minimumSystemVersion": "13.0"
     }
 }
